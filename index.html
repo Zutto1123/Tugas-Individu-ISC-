@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Vault — Your Ultimate Gaming Library</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bxs-ghost'></i>Pixel<span>Vault</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Dashboard</a></li>
+                <li><a href="#genres">Genres</a></li>
+                <li><a href="#games">Library</a></li>
+            </ul>
+            <button id="mobile-menu-btn" class="mobile-toggle">
+                <i class='bx bx-menu'></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-grid-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <span class="badge">Survival Horizon</span>
+                <h1 class="animate-gradient">Forge Your Own Destiny</h1>
+                <p>Welcome to Pixel Vault, your curated collection of the most demanding, beautiful, and unforgiving gaming worlds. Explore. Survive. Dominate.</p>
+                <div class="hero-btns">
+                    <button class="cta-button pulse-effect">Explore Library</button>
+                    <button class="btn-outline">Watch Trailer</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="genres" class="grid-section reveal">
+            <div class="section-header">
+                <h2>BROWSE BY GENRE</h2>
+                <p class="section-subtitle">Find your next obsession</p>
+            </div>
+            
+            <div class="bento-grid">
+                <div class="bento-item tall">
+                    <i class='bx bx-target-lock'></i>
+                    <h3>Action & FPS</h3>
+                </div>
+                <div class="bento-item">
+                    <i class='bx bx-map-alt'></i>
+                    <h3>Adventure</h3>
+                </div>
+                <div class="bento-item">
+                    <i class='bx bxs-skull'></i>
+                    <h3>Horror</h3>
+                </div>
+                <div class="bento-item wide">
+                    <i class='bx bx-group'></i>
+                    <h3>Multiplayer Co-op</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="games" class="content-section reveal">
+            <div class="section-header">
+                <h2>FEATURED GAMES</h2>
+                <a href="#" class="view-all">View All <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            
+            <div class="card-container">
+                <article class="card">
+                    <div class="card-img-holder">
+                        <img src="assets/GreenHell.jpg" alt="Green Hell Gameplay">
+                    </div>
+                    <div class="card-info">
+                        <div class="game-meta">
+                            <span class="tag">SURVIVAL</span>
+                            <div class="rating">
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star-half'></i>
+                            </div>
+                        </div>
+                        <h3>Green Hell</h3>
+                        <p>Survive the harsh and unforgiving Amazonian rainforest. A psychological and physiological struggle.</p>
+                        <div class="card-footer">
+                            <i class='bx bxl-windows'></i>
+                            <span class="price">Play Now</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img-holder">
+                        <img src="assets/Left4dead2.jpg" alt="Left 4 Dead 2 Gameplay">
+                    </div>
+                    <div class="card-info">
+                        <div class="game-meta">
+                            <span class="tag">CO-OP</span>
+                            <div class="rating">
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                            </div>
+                        </div>
+                        <h3>Left 4 Dead 2</h3>
+                        <p>Team up with friends and fight through endless hordes of the undead. Classic co-op action.</p>
+                        <div class="card-footer">
+                            <i class='bx bxl-windows'></i>
+                            <span class="price">Play Now</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img-holder">
+                        <img src="assets/roblox.jpg.jfif" alt="Roblox Gameplay">
+                    </div>
+                    <div class="card-info">
+                        <div class="game-meta">
+                            <span class="tag">MULTIPLAYER</span>
+                            <div class="rating">
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star-half'></i>
+                            </div>
+                        </div>
+                        <h3>Roblox</h3>
+                        <p>Dive into millions of immersive user-generated 3D worlds, from gloomy grunge aesthetics to intense survival runs.</p>
+                        <div class="card-footer">
+                            <i class='bx bxl-windows'></i>
+                            <span class="price">Play Now</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-img-holder">
+                        <img src="assets/theforest.jpg" alt="The Forest Gameplay">
+                    </div>
+                    <div class="card-info">
+                        <div class="game-meta">
+                            <span class="tag">SURVIVAL</span>
+                            <div class="rating">
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                            </div>
+                        </div>
+                        <h3>The Forest</h3>
+                        <p>Build, explore, and survive in a terrifying first-person survival horror simulator.</p>
+                        <div class="card-footer">
+                            <i class='bx bxl-windows'></i>
+                            <span class="price">Play Now</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <a href="#" class="logo footer-logo">
+                <i class='bx bxs-ghost'></i>Pixel<span>Vault</span>
+            </a>
+            <p>&copy; 2026 Pixel Vault. Created for Web Fundamentals Final Project.</p>
+            <div class="social-links">
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-discord-alt'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
